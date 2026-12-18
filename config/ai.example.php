@@ -1,0 +1,4 @@
+<?php
+return [
+    'api_key' => 'your-openrouter-api-key-here',
+];

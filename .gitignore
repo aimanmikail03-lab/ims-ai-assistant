@@ -1,0 +1,28 @@
+# Secrets and local configuration
+.env
+.env.*
+config/ai.local.php
+
+# Live database and backups
+database/*.db
+database/*.db-*
+database/*.sqlite
+database/*.sqlite3
+database/*.bak*
+database/*.backup
+database/*.pre-*
+database/*.tmp
+database/*.journal
+database/*.sql
+
+# Temporary files and editor artifacts
+*.bak
+*.bak[0-9]*
+*.tmp
+*.log
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local image archive not required by the web application code
+pic/
